@@ -1,5 +1,3 @@
-## Game Mode
-
 Key | Replace with...
 -------|--------
 &lt;card&gt; | A card number or name (e.g. "2", "Sludge Belcher", "4")
