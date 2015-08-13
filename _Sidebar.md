@@ -1,9 +1,9 @@
-[[Home]]
+* [[Home]]
 
-[[Installation]]
+* [[Installation]]
 
-Commands
-* [[Menu Mode]]
-* [[Game Mode]]
+* Commands
+ * [[Menu Mode]]
+ * [[Game Mode]]
 
-[[Troubleshooting]]
+* [[Troubleshooting]]
