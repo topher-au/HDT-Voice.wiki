@@ -1,5 +1,3 @@
-## Menu Mode
-
 Since it is impossible to tell which menu the game is on, all of the following commands are available at any time.
 
 ### Main Menu
