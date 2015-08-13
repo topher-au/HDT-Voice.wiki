@@ -8,6 +8,7 @@
 <p>![An image showing where to find the options button](http://i.imgur.com/cYJ6eF7.png)</p>
 6. Choose plugins on the left and the select HDT-Voice and move the slider to enable the plugin
 <p>![A view of the Hearthstone Deck Tracker settings window](http://i.imgur.com/Hl2vxBg.png)</p>
-7. Click Settings to change some basic settings
-<p>![The Settings window for HDT-Voice](http://i.imgur.com/FNVp9Lx.png)</p>
-8. If all has gone successfully, you should now see "HDT-Voice: Listening... on your Hearthstone Deck Tracker overlay
+7. From the Hearthstone Deck Tracker main window, select *Plugins* -&gt; *HDT-Voice settings...*
+<p>![HDT plugins menu](http://i.imgur.com/Z1YwhDy.png)</p>
+8. Click Settings to change some basic settings
+<p>![The Settings window for HDT-Voice](http://i.imgur.com/UXwRjEb.png)</p>
